@@ -2,7 +2,7 @@
 
 Une application Single-Page (SPA) conçue pour la simulation et l'estimation de biens immobiliers de prestige dans la région Bordelaise. 
 
-Ce projet a été réalisé et présenté en tant que Lead Developer dans le cadre d'un module académique (Communication professionnelle) de **Licence 3 MIAGE**. Il met en avant une architecture front-end moderne croisée avec une véritable logique métier (tunnel de conversion, algorithme de valorisation).
+Ce projet a été réalisé dans le cadre d'un module académique (Communication professionnelle) de **Licence 3 MIAGE**. Il met en avant une architecture front-end moderne croisée avec une véritable logique métier (tunnel de conversion, algorithme de valorisation).
 
 🌐 **[Voir la Démo en Ligne](https://msq15.github.io/gironde-prestige/)**
 
@@ -63,11 +63,3 @@ Pour consolider l'algorithme d'estimation, un dashboard interactif a été réal
 ![Aperçu du Dashboard](./powerbi-dashboard/dashboard-preview.png)
 *(Retrouvez le fichier source .pbix et l'export PDF dans le dossier `/powerbi-dashboard`)*
 
----
-
-## 👨‍💻 Auteur
-
-**Mohammed Squalli Houssaini**
-- Étudiant en L3 MIAGE (Après un parcours L1/L2 Informatique pure)
-- Ouvert aux opportunités en développement (Alternance / Stage).
-- 🔗 [Mon profil LinkedIn](https://www.linkedin.com/in/mohammed-squalli-houssaini-miage/)
